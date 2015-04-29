@@ -2,16 +2,33 @@
 You have to set up a public file in JSON format.
 
 Add "@p3=" followed by a link to the file the community description. (Must be over HTTPS)
+```
   @p3=https://example.com/rs.json
-
+```
 The file can contain any of the settings that can be seen below.
 
 '''Note:''' Because of security, the file MUST respond with the ''Access-Control-Allow-Origin'' header.
 This MUST have a value of "https://plug.dj" or simply "*".
 
+**Nginx:**
+```nginx
+add_header   Access-Control-Allow-Origin 'https://plug.dj';
+
+//or
+
+add_header   Access-Control-Allow-Origin '*';
+``` 
+**Apache:**
+``` aconf
+ Header set Access-Control-Allow-Origin "https://plug.dj"
+ 
+//or 
+
+ Header set Access-Control-Allow-Origin "*"
+```
 ## Hosting
 
-We offers hosting of your Room Settings settings at https://rss.plugcubed.net/
+We offer hosting of your Room Settings at https://rss.plugcubed.net/
 
 ## Settings
 Here you can see all the settings that can be set.
@@ -35,9 +52,9 @@ If a setting isn't set, then it will just be default.
 | rules.allowAutorespond | ```"true"``` | Allow p3 users to use AFK Autorepond | ```"true"``` |
 | rules.allowAutowoot | ```"true"``` | Allow p3 users to use Autowoot | ```"true"```
 
-=== Base file ===
+## Base file
 You can use this as a start file for your RS file.
-```javascript
+```json
 {
     "author": "",
     "colors": {
