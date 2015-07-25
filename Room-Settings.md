@@ -46,7 +46,7 @@ If a setting isn't set, then it will just be default.
 | css.rule | ```[]``` | List of CSS rules | ```[ "#room-name": {     "color": "blue",     "font-variant": "small-caps" }, "#now-playing-media": {     "font-variant": "small-caps" } ]``` |
 | images.background | ```undefined``` | Change the background image of the room | ```"http:\/\/example.com\/background.png"``` |
 | images.booth | ```undefined``` | Set a booth image (Max 300x100px) | ```"http:\/\/example.com\/booth.png"``` |
-| images.chat.* | ```[]``` | Change the chat icon of a rank | ```{ "admin": "http:\/\/example.com\/admin.png", "ambassador": "http:\/\/example.com\/ambassador.png", "bouncer": "http:\/\/example.com\/bouncer.png", "cohost": "http:\/\/example.com\/cohost.png", "residentdj": "http:\/\/example.com\/residentdj.png", "host": "http:\/\/example.com\/host.png", "manager": "http:\/\/example.com\/manager.png" } ``` |
+| images.icons.* | ```[]``` | Change the chat icon of a rank | ```{ "admin": "http:\/\/example.com\/admin.png", "ambassador": "http:\/\/example.com\/ambassador.png", "bouncer": "http:\/\/example.com\/bouncer.png", "cohost": "http:\/\/example.com\/cohost.png", "residentdj": "http:\/\/example.com\/residentdj.png", "host": "http:\/\/example.com\/host.png", "manager": "http:\/\/example.com\/manager.png" } ``` |
 | images.playback | ```undefined``` | Change the background image to the video player | ```"http:\/\/example.com\/playback.png"``` |
 | rules.allowAutojoin | ```"true"``` | Allow p3 users to use Autojoin | ```"true"``` |
 | rules.allowAutorespond | ```"true"``` | Allow p3 users to use AFK Autorepond | ```"true"``` |
