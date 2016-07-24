@@ -50,7 +50,8 @@ If a setting isn't set, then it will just be default.
 | images.playback | ```undefined``` | Change the background image to the video player | ```"http:\/\/example.com\/playback.png"``` |
 | rules.allowAutojoin | ```"true"``` | Allow p3 users to use Autojoin | ```"true"``` |
 | rules.allowAutorespond | ```"true"``` | Allow p3 users to use AFK Autorepond | ```"true"``` |
-| rules.allowAutowoot | ```"true"``` | Allow p3 users to use Autowoot | ```"true"```
+| rules.allowAutowoot | ```"true"``` | Allow p3 users to use Autowoot | ```"true"``` |
+| rules.allowEmotes | ```"true"``` | Allow p3 users to use custom emotes (Twitch currently) | ```"true"``` |
 
 ## Base file
 You can use this as a start file for your RS file.
@@ -93,7 +94,8 @@ You can use this as a start file for your RS file.
     "rules": {
         "allowAutojoin": "true",
         "allowAutorespond": "true",
-        "allowAutowoot": "true"
+        "allowAutowoot": "true",
+       "allowEmotes": "true"
     }
 }
 ```
