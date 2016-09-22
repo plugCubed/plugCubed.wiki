@@ -1,5 +1,5 @@
 ## Setup
-You have to set up a public file in JSON format.
+plugCubed requires a JSON file that can be publicly accessible with the correct headers.
 
 Add "@p3=" followed by a link to the file the community description. (Must be over HTTPS)
 ```
@@ -7,7 +7,7 @@ Add "@p3=" followed by a link to the file the community description. (Must be ov
 ```
 The file can contain any of the settings that can be seen below.
 
-'''Note:''' Because of security, the file MUST respond with the ''Access-Control-Allow-Origin'' header.
+**Note:** Because of security, the file MUST respond with the ''Access-Control-Allow-Origin'' header.
 This MUST have a value of "https://plug.dj" or simply "*".
 
 **Nginx:**
@@ -52,7 +52,7 @@ If a setting isn't set, then it will just be default.
 | rules.allowAutorespond | ```"true"``` | Allow p3 users to use AFK Autorepond | ```"true"``` |
 | rules.allowAutowoot | ```"true"``` | Allow p3 users to use Autowoot | ```"true"``` |
 | rules.allowEmotes | ```"true"``` | Allow p3 users to use custom emotes (Twitch currently) | ```"true"``` |
-
+| rules.allowShowingMehs | ```"true"``` | Allow p3 users to see who mehed a song | ```"true"``` |
 ## Base file
 You can use this as a start file for your RS file.
 ```json
@@ -95,7 +95,8 @@ You can use this as a start file for your RS file.
         "allowAutojoin": "true",
         "allowAutorespond": "true",
         "allowAutowoot": "true",
-       "allowEmotes": "true"
+        "allowEmotes": "true",
+        "allowShowingMehs": "true"
     }
 }
 ```
