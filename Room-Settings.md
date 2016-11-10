@@ -1,3 +1,6 @@
+# For up to date documentation, it is now on the [plugcubed](https://plugcubed.net/roomsettings) site
+
+
 ## Setup
 plugCubed requires a JSON file that can be publicly accessible with the correct headers.
 
